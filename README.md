@@ -38,4 +38,4 @@ pytest
 
 ## Where it is now
 
-The function is deployed on Lambda and I have tested it in the AWS console. It does not have a web address yet. Next I want to add API Gateway, and later move the prices into a database.
+The function is deployed on Lambda behind an API Gateway HTTP API. I have not shared the link publicly. Next I want to move the prices into a database.
