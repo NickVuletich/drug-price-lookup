@@ -2,7 +2,8 @@ import json
 
 DRUGS = {
     "aspirin": {"price": 8.99, "effective_date": "2026-01-15"},
-    "ibuprofen": {"price": 12.99, "effective_date": "2026-05-18"}
+    "ibuprofen": {"price": 12.99, "effective_date": "2026-05-18"},
+    "amoxicillin": {"price": 8.09, "effective_date": "2025-12-08"}
 }
 
 def lambda_handler(event, context):
